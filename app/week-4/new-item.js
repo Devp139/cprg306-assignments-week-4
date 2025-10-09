@@ -1,12 +1,12 @@
-"use client"; // ✅ Required for client-side interactivity
+"use client"; // Required for client-side interactivity
 
 import { useState } from "react";
 
 export default function NewItem() {
-  // ✅ Step 3: Initialize state
+  // Initialize state
   const [quantity, setQuantity] = useState(1);
 
-  // ✅ Step 4: Functions
+  // Functions
   const increment = () => {
     setQuantity((prev) => (prev < 20 ? prev + 1 : prev));
   };
@@ -15,7 +15,7 @@ export default function NewItem() {
     setQuantity((prev) => (prev > 1 ? prev - 1 : prev));
   };
 
-  // ✅ Step 5 + 6: Render & Style
+  // Render & Style
   return (
     <div className="flex items-center gap-4 p-6 bg-gray-100 rounded-xl shadow-md w-fit">
       {/* Decrement Button */}
@@ -45,3 +45,4 @@ export default function NewItem() {
     </div>
   );
 }
+
